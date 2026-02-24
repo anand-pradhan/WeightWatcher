@@ -1,0 +1,26 @@
+# ── Dependencies ─────────────────────────────────────────────
+node_modules/
+
+# ── Next.js build output ─────────────────────────────────────
+.next/
+out/
+
+# ── Database (ALL SQLite files must be excluded) ─────────────
+# The .db-wal and .db-shm files are WAL journal files created
+# alongside the main .db file in WAL mode. If these end up in
+# git, pulling on a different machine (e.g. Raspberry Pi) can
+# corrupt the database or silently overwrite live data.
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# ── Environment ───────────────────────────────────────────────
+.env
+.env.local
+.env*.local
+
+# ── OS / Editor ───────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
